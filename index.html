@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>AURA STUDIO - Thời Trang Hiện Đại</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+	<!-- Các khối màu trang trí nền (CSS Ambient Blobs) -->
+	<div class="bg-orb orb-1"></div>
+	<div class="bg-orb orb-2"></div>
+	<div class="bg-orb orb-3"></div>
+
+	<!-- Thanh điều hướng hiệu ứng kính mờ -->
+	<header class="glass-header">
+		<div class="logo">AURA<span>STUDIO</span></div>
+		<nav class="nav-links">
+			<a href="#collection">Bộ sưu tập</a>
+			<a href="#lookbook">Phong cách</a>
+		</nav>
+		<button class="cart-btn" id="open-cart-btn">
+			🛍️ Giỏ hàng (<span id="cart-count">0</span>)
+		</button>
+	</header>
+
+	<!-- Banner nền chuyển sắc động + họa tiết lưới -->
+	<section class="hero">
+		<div class="hero-content">
+			<span class="badge">NEW COLLECTION 2027</span>
+			<h1>ĐỊNH HÌNH PHONG CÁCH THỜI TRANG ĐƯƠNG ĐẠI</h1>
+			<p>Thiết kế tối giản, chất liệu cao cấp và bảng màu tinh tế dành riêng cho gu thẩm mỹ của bạn.</p>
+			<a href="#collection" class="cta-btn">Khám phá ngay ↓</a>
+		</div>
+	</section>
+
+	<!-- Khu vực sản phẩm -->
+	<main class="container" id="collection">
+		<div class="filters" id="filter-bar">
+			<button class="filter-btn active" data-cat="all">Tất cả</button>
+			<button class="filter-btn" data-cat="ao">Áo &amp; Blazer</button>
+			<button class="filter-btn" data-cat="quan">Quần &amp; Chân váy</button>
+			<button class="filter-btn" data-cat="phukien">Phụ kiện</button>
+		</div>
+
+		<div class="grid" id="product-grid"></div>
+	</main>
+
+	<!-- Khu vực Lookbook nền họa tiết sọc chéo -->
+	<section class="lookbook-banner" id="lookbook">
+		<div class="lookbook-card">
+			<h2>MIX &amp; MATCH ĐA DẠNG</h2>
+			<p>Tự do phối hợp trang phục công sở thanh lịch hoặc dạo phố năng động chỉ trong vài giây.</p>
+		</div>
+	</section>
+
+	<!-- Giỏ hàng trượt ngang -->
+	<div class="modal-bg" id="cart-modal">
+		<div class="cart-drawer">
+			<div class="cart-header">
+				<h3>Túi mua sắm</h3>
+				<button class="close-btn" id="close-cart-btn">&times;</button>
+			</div>
+			<div class="cart-items" id="cart-items"></div>
+			<div class="cart-footer">
+				<div class="total-row">
+					<span>Tạm tính:</span>
+					<span id="cart-total">0đ</span>
+				</div>
+				<button class="checkout-btn" id="checkout-btn">Thanh toán đơn hàng</button>
+			</div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
